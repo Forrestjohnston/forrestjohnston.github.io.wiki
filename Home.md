@@ -3,6 +3,6 @@
 * Category Zero
 [Link to somewhere](http://www.yahoo.com)
 * Category One
-[Link to elsewhere](http://www.google.com)
+[HowTo:--Do-something...](https://github.com/Forrestjohnston/forrestjohnston.github.io/wiki/HowTo:--Do-something...)
 
 
